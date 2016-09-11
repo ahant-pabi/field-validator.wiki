@@ -15,11 +15,11 @@ At the end of the validation, it returns an error message (if validation type is
 ## The Annotations 
 * FieldInfo : It provides most of the information about the field needed to perform the validation. It has 3 properties
 
-             `name`: This is name of the field used in error messages. If none provided, it considers the declared field or variable name.
+   `name`: This is name of the field used in error messages. If none provided, it considers the declared field or variable name.
 
-             `optional` : It tells if a field is optional or required. The default value is `true` which means every field is considered as `optional`, by default.
+   `optional` : It tells if a field is optional or required. The default value is `true` which means every field is considered as `optional`, by default.
 
-             `validatorType` : The validator associated with the field. The default validator is `DEFAULT`.
+   `validatorType` : The validator associated with the field. The default validator is `DEFAULT`.
 * Collection Type : It tells that the field is of collection type. It has only one property `minSize` which has a default value of 1.
 
 ## The Validators
