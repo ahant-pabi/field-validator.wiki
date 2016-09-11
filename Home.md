@@ -42,7 +42,7 @@ The main class which is used to initiate the validation is `RequiredFieldValidat
 * type : The object on which validation needs to be performed
 * validationType : One the validation types, `FAIL_FAST` or `CONTINUE`.
 
-### Usage Example
+### Example
 _Kotlin_ : `val result = RequiredFieldValidator.validate(personInstance, FieldValidationType.FAIL_FAST)`
 
 _Java_ : `Set<String> errors = RequiredFieldValidator.INSTANCE.validate(personInstance, FieldValidationType.FAIL_FAST);`
