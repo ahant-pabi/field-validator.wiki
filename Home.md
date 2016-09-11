@@ -6,7 +6,7 @@ The intention behind making this library is to minimize the cumbersome or repeat
 
 It works based on annotations assigned to individual fields of a class. The library consists of 3 main components such as `annotations`, `validators` and `validation types`.
 
-1. Annotations : They are used to provide information about the fields. There are 2 annotations which are `FieldInfo` and _CollectionType_
+1. Annotations : They are used to provide information about the fields. There are 2 annotations which are `FieldInfo` and `CollectionType`
 2. Validators : They actually do the validation. A field can be associated with at most one `validator` which can be declared using `FieldInfo` annotation. Currently, there are 7 different types of `validators` available.
 3. Validation Types: The inform the `validator` what needs to be done when the field validation fails. The available options are `FAIL_FAST` and `CONTINUE`.
 
