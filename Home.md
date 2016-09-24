@@ -36,7 +36,7 @@ At the end of the validation, it returns an error message (if validation type is
 * `CONTINUE` : This tells that the validation should continue for all declared fields even if some of them fail. It's helpful in cases where we want to collect all the failed scenarios or messages.
 
 ## Usage
-The main class which is used to initiate the validation is `RequiredFieldValidator` which is a _Singlton_ class. It has a single `public validate` method as mentioned below.
+The main class which is used to initiate the validation is `RequiredFieldValidator` which is a _Singleton_ class. It has a single `public validate` method as mentioned below.
 
 `public final fun validate(type: Any, validationType: FieldValidationType): Set<String>`. It takes 2 arguments
 * type : The object on which validation needs to be performed
